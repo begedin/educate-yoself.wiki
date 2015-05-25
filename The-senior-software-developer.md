@@ -1,1 +1,0 @@
-This is the index page for my notes/synopsis of the Senior Software Developer book.
